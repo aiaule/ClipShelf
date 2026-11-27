@@ -1,0 +1,48 @@
+[package]
+name = "clipshelf"
+version = "0.4.8"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+arboard = { version = "3.6", features = ["image-data"] }
+base64 = "0.22"
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde"] }
+image = { version = "0.25", default-features = false, features = ["png", "ico", "jpeg", "webp"] }
+imageproc = { version = "0.25", default-features = false }
+ort = { version = "=2.0.0-rc.10", default-features = false, features = ["std", "download-binaries"] }
+keyring = { version = "3.6", features = ["apple-native", "windows-native"] }
+open = "5"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+resvg = { version = "0.45", default-features = false }
+rfd = { version = "0.15", default-features = false }
+rusqlite = { version = "0.37", features = ["bundled"] }
+scraper = "0.24"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = ["image-png", "tray-icon", "macos-private-api"] }
+tauri-plugin-autostart = "2"
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-single-instance = "2"
+tokio = { version = "1", features = ["net", "sync", "time"] }
+url = "2"
+uuid = { version = "1", features = ["serde", "v4"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+block2 = "0.6"
+core-foundation = "0.10"
+core-graphics = "0.25"
+objc2 = "0.6"
+objc2-app-kit = { version = "0.3", default-features = false, features = ["libc", "NSScreen", "NSWindow", "NSPasteboard", "NSRunningApplication", "NSWorkspace"] }
+objc2-foundation = { version = "0.3", default-features = false, features = ["NSGeometry", "NSProcessInfo", "NSValue"] }
+objc2-core-graphics = { version = "0.3", default-features = false, features = ["CGImage", "CGDataProvider"] }
+objc2-screen-capture-kit = { version = "0.3", default-features = false, features = ["std", "block2", "objc2-core-graphics", "SCScreenshotManager", "SCShareableContent", "SCStream"] }
+
+[target.'cfg(target_os = "macos")'.dev-dependencies]
+objc2-foundation = { version = "0.3", default-features = false, features = ["NSData"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_DataExchange", "Win32_Graphics_Gdi", "Win32_System_LibraryLoader", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging"] }
+windows = { version = "0.62", features = ["Win32_System_Com", "Win32_System_Ole", "Win32_System_Variant", "Win32_UI_Accessibility", "Win32_UI_WindowsAndMessaging", "Win32_System_Threading"] }

@@ -1,0 +1,19 @@
+:root:has(.quick-search), body:has(.quick-search) { background: transparent; overflow: hidden; }
+.quick-search { position: relative; display: flex; flex-direction: column; color: var(--ink); border: 1px solid var(--line); border-radius: 19px; overflow: hidden; background: color-mix(in srgb, var(--paper) 85%, transparent); }
+.quick-search-field { display: flex; flex: none; align-items: center; gap: 12px; height: 64px; padding: 0 12px 0 17px; color: var(--muted); }
+.quick-search-field > svg { flex: none; color: var(--accent-strong); stroke-width: 1.7; }
+.quick-search-field input { flex: 1; min-width: 0; border: 0; outline: none; background: transparent; color: var(--ink); font-size: 22px; letter-spacing: -.045em; }
+.quick-search-field input:focus-visible { outline: none; }
+.quick-search-field input::placeholder { color: var(--muted); }
+.quick-scope { display: flex; align-items: center; gap: 3px; border-left: 1px solid var(--line); padding-left: 9px; }
+.quick-scope button, .quick-dismiss { width: 31px; height: 31px; display: grid; place-items: center; border: 0; border-radius: 8px; padding: 0; background: transparent; color: var(--muted); }
+.quick-scope button:hover, .quick-dismiss:hover { background: var(--hover); color: var(--ink); }
+.quick-scope button[aria-pressed=true] { background: var(--tint); color: var(--accent-strong); }
+.quick-dismiss { width: 27px; height: 27px; }
+.quick-caption { display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding: 9px 15px 5px; color: var(--muted); font-size: 11px; font-weight: 650; }
+.quick-search .clip-browser { max-height: 432px; }
+.quick-state { margin: 6px 15px 15px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.quick-state.error { color: var(--danger); }
+.quick-search-footer { display: flex; flex: none; flex-wrap: wrap; gap: 4px 13px; padding: 6px 15px; margin-top: 5px; border-top: 1px solid var(--line); color: var(--muted); font-size: 10px; }
+.quick-search-footer span:last-child { margin-left: auto; }
+@media (prefers-reduced-transparency: reduce) { .quick-search { background: var(--paper); } }

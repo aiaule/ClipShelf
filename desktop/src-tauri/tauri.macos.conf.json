@@ -1,0 +1,4 @@
+{
+  "app": { "macOSPrivateApi": true },
+  "bundle": { "targets": ["app"], "macOS": { "entitlements": "capture-entitlements.plist" } }
+}

@@ -1,0 +1,6 @@
+:root:has(.clip-hover-panel), body:has(.clip-hover-panel) { background: transparent; min-width: 0; overflow: hidden; }
+.clip-hover-panel { display: block; width: max-content; max-width: var(--preview-width); max-height: var(--preview-height); overflow: hidden; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); padding: 9px 11px; }
+.clip-hover-panel pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 12px; line-height: 1.5; }
+.clip-hover-panel img { display: block; max-width: calc(var(--preview-width) - 2px); max-height: calc(var(--preview-height) - 2px); object-fit: contain; border-radius: 7px; }
+.clip-hover-panel:has(img) { padding: 0; }
+.clip-hover-panel span { font-size: 12px; color: var(--muted); }

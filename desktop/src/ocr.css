@@ -1,0 +1,44 @@
+.ocr-overlay {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #131b20;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  outline: none;
+}
+
+.ocr-frame, .ocr-mask {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.ocr-hint {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  border: 1px solid #ffffff38;
+  border-radius: 9px;
+  background: #141b20eb;
+  box-shadow: 0 2px 10px #0004;
+  color: #fff;
+  font-size: 13px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.ocr-hint kbd {
+  border: 1px solid #ffffff50;
+  border-radius: 4px;
+  padding: 0 4px;
+  font: inherit;
+}

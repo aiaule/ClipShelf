@@ -1,0 +1,14 @@
+.DS_Store
+.env
+*.local.json
+publish/
+node_modules/
+dist/
+target/
+bin/
+obj/
+__pycache__/
+tests/fnos.py
+desktop/src-tauri/gen/
+desktop/src-tauri/icons/android/
+desktop/src-tauri/icons/ios/

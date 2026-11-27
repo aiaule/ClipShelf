@@ -1,0 +1,36 @@
+.clip-browser { display: flex; flex-direction: column; min-height: 0; overflow: hidden; padding: 0 8px 6px; }
+.clip-browser-list { flex: 1 1 auto; min-width: 0; min-height: 0; overflow: auto; scrollbar-width: thin; outline-offset: -2px; padding: 2px; }
+.clip-card-group { display: grid; gap: 5px; }
+.clip-card-group + .clip-card-group { margin-top: 8px; }
+.clip-card-group > h2 { display: flex; align-items: center; justify-content: space-between; font-size: 11px; margin: 3px 3px 2px; color: var(--muted); }
+.clip-card-group > h2 small { font: inherit; }
+.clip-card { min-width: 0; padding: 5px 7px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; }
+.clip-card[data-active=true] { background: var(--tint); border-color: var(--accent-strong); }
+.clip-card:hover { background: var(--hover); }
+.clip-card > header, .clip-card > footer { display: flex; gap: 4px; align-items: center; justify-content: space-between; font-size: 11px; color: var(--muted); }
+.clip-card-time { display: flex; gap: 4px; align-items: center; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.clip-card-time svg { flex: none; }
+.bookmark-icon { flex: none; object-fit: contain; }
+.clip-card-tools { display: flex; align-items: center; flex-shrink: 0; gap: 2px; }
+.clip-card-tools .icon { width: 23px; height: 23px; padding: 0; }
+.clip-card-tools .icon[aria-pressed=true], .clip-card-tools .icon[data-saved=true] { color: var(--accent-strong); opacity: 1; }
+.clip-card-tools .icon[data-saved=true] svg { fill: currentColor; }
+.clip-card-tools kbd { display: grid; place-items: center; min-width: 17px; height: 18px; margin-left: 2px; padding-inline: 3px; white-space: nowrap; border: 1px solid var(--line); border-radius: 5px; font: 11px system-ui; color: var(--accent-strong); background: var(--paper); }
+.clip-card-select { display: grid; gap: 3px; width: 100%; padding: 3px 2px; color: var(--ink); border: 0; background: none; text-align: left; }
+.clip-card-select > :is(span:not(.clip-picture),small,strong) { min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 12px; line-height: 1.45; }
+.clip-card-select > small, .clip-card-select .clip-card-url { color: var(--accent-strong); }
+.clip-card > footer { justify-content: flex-end; white-space: nowrap; min-height: 15px; }
+.clip-card > footer span:first-child { flex: 1; text-overflow: ellipsis; overflow: hidden; }
+.clip-picture { display: block; min-width: 78px; min-height: 35px; color: var(--muted); }
+.clip-picture > span { display: flex; align-items: center; gap: 4px; padding: 5px 0; font-size: 11px; }
+.clip-picture img { display: block; max-width: 100%; max-height: 108px; object-fit: contain; border-radius: 5px; }
+.clip-feedback { flex: none; display: block; margin: 3px 10px; font-size: 11px; color: var(--accent-strong); }
+.clip-feedback.error { color: var(--danger); }
+.clip-dialog-layer { position: absolute; inset: 0; z-index: 4; display: grid; place-items: center; background: rgb(20 22 25 / .36); padding: 14px; }
+.clip-dialog { width: min(100%, 380px); display: grid; gap: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); padding: 15px; }
+.clip-dialog h2 { font-size: 15px; margin: 0; }
+.clip-dialog p { margin: 0; font-size: 12px; }
+.clip-dialog textarea { resize: vertical; max-height: 170px; }
+.compact .clip-card { padding-block: 2px; }
+.clip-dialog label { display: grid; gap: 5px; font-size: 12px; }
+.clip-dialog select { width: 100%; padding: 6px; border: 1px solid var(--line); border-radius: 7px; color: var(--ink); background: var(--paper); }

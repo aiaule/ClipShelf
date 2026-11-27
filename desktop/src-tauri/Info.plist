@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>LSUIElement</key>
+  <true/>
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>ClipShelf 需要连接你指定的飞牛服务器，以同步书签和剪贴板。</string>
+  <key>NSAppleEventsUsageDescription</key>
+  <string>ClipShelf 仅在你按下收藏快捷键且未选中文字时，读取 Chrome 当前标签页的标题和网址。</string>
+</dict>
+</plist>

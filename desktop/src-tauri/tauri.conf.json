@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ClipShelf",
+  "version": "0.4.8",
+  "identifier": "com.clipshelf.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      { "label": "main", "title": "ClipShelf", "width": 1080, "height": 720, "minWidth": 620, "minHeight": 480, "create": false, "visible": false },
+      { "label": "history", "title": "剪贴板", "url": "index.html#history", "width": 490, "height": 650, "minWidth": 360, "minHeight": 420, "create": false, "visible": false, "skipTaskbar": true },
+      { "label": "search", "title": "快捷搜索", "url": "index.html#search", "width": 636, "height": 66, "create": false, "visible": false, "focus": false, "center": true, "decorations": false, "transparent": true, "windowEffects": { "effects": ["popover"], "radius": 19, "state": "active" }, "resizable": false, "alwaysOnTop": true, "visibleOnAllWorkspaces": true, "skipTaskbar": true },
+      { "label": "clip-preview", "title": "剪贴板预览", "url": "index.html#clip-preview", "width": 240, "height": 64, "visible": false, "focus": false, "focusable": false, "decorations": false, "transparent": true, "shadow": false, "resizable": false, "alwaysOnTop": true, "visibleOnAllWorkspaces": true, "skipTaskbar": true },
+      { "label": "ocr-overlay", "title": "框选取字", "url": "index.html#ocr-overlay", "visible": false, "focus": false, "decorations": false, "shadow": false, "resizable": false, "alwaysOnTop": true, "visibleOnAllWorkspaces": true, "skipTaskbar": true },
+      { "label": "capture-notice", "title": "快捷收藏反馈", "url": "index.html#capture-notice", "width": 356, "height": 78, "create": false, "visible": false, "focus": false, "focusable": false, "decorations": false, "transparent": true, "shadow": false, "resizable": false, "alwaysOnTop": true, "visibleOnAllWorkspaces": true, "skipTaskbar": true }
+    ],
+    "security": { "csp": "default-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src ipc: http://ipc.localhost" }
+  },
+  "bundle": {
+    "active": true,
+    "resources": { "src/ocr/models/LICENSE": "licenses/PP-OCRv6.txt", "src/ocr/models/README.md": "licenses/PP-OCRv6.md" },
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/icon.icns", "icons/icon.ico"]
+  }
+}
